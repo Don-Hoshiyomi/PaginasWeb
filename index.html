@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo Americano de Historia Natural | Una Noche en el Museo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <input type="checkbox" id="modo-noche" class="interruptor-oculto">
+
+    <div class="contenedor-general">
+
+        <header class="encabezado">
+            <div class="logo">
+                <img src="Museo1.png" alt="Logo del Museo Americano de Historia Natural" class="logo-img">
+                <div class="logo-textos">
+                    <span class="nombre-museo">Museo Americano de Historia Natural</span>
+                    <span class="subtitulo">Historia, Ciencia y Antiguas Civilizaciones</span>
+                </div>
+            </div>
+
+            <nav class="menu" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#exposiciones">Exposiciones</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#horarios">Horarios</a></li>
+                    <li><a href="#entradas">Entradas</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="portada-museo" id="inicio">
+            <div class="portada-texto">
+                <h2 class="titulo-dia">Explora siglos de historia bajo la luz del día</h2>
+                <h2 class="titulo-noche">¡La Tabla de Ahkmenrah ha despertado el museo!</h2>
+
+                <p class="desc-dia">
+                    Recorre nuestras salas de paleontología, fauna y civilizaciones antiguas en un ambiente tranquilo, educativo y lleno de descubrimientos.
+                </p>
+                <p class="desc-noche">
+                    Las exhibiciones han cobrado vida entre pasillos silenciosos. Observa con precaución cómo los pasillos cambian cuando cae la noche.
+                </p>
+            </div>
+
+            <div class="portada-imagen">
+                <img src="Museo.jpg" alt="Fachada principal del Museo Americano de Historia Natural">
+            </div>
+        </section>
+
+        <section id="exposiciones" class="seccion">
+            <h2 class="titulo-dia">Exposiciones Permanentes</h2>
+            <h2 class="titulo-noche">Salas Activas Durante la Noche</h2>
+
+            <p class="intro-seccion info-dia">
+                Conoce las áreas principales del museo y planifica tu recorrido por cada sala.
+            </p>
+            <p class="intro-seccion info-noche">
+                Cada ala del museo presenta comportamientos inesperados mientras la tablilla permanezca activa.
+            </p>
+
+            <div class="grid-exposiciones">
+                <article class="tarjeta-expo">
+                    <span class="etiqueta-tema">Paleontología</span>
+                    <h3>Salón de los Dinosaurios</h3>
+                    <p class="desc-dia">
+                        Esqueletos fósiles originales y réplicas a escala real que muestran la evolución de los grandes reptiles prehistóricos.
+                    </p>
+                    <p class="desc-noche">
+                        Rexy busca cualquier pelota perdida por los pasillos y vigila el vestíbulo con pasos pesados.
+                    </p>
+                    <a href="#galeria-dinosaurios" class="btn-enlace">Ver en galería →</a>
+                </article>
+
+                <article class="tarjeta-expo">
+                    <span class="etiqueta-tema">Fauna y Naturaleza</span>
+                    <h3>Dinosaurios y Fauna Histórica</h3>
+                    <p class="desc-dia">
+                        Dioramas detallados con especies y ejemplares emblemáticos de distintas épocas naturales.
+                    </p>
+                    <p class="desc-noche">
+                        Dexter trepa por las estructuras y revisa cada rincón apenas se apagan las luces del recinto.
+                    </p>
+                    <a href="#galeria-fauna" class="btn-enlace">Ver en galería →</a>
+                </article>
+
+                <article class="tarjeta-expo">
+                    <span class="etiqueta-tema">Historia y Miniaturas</span>
+                    <h3>Salón de Historia y Vitrinas</h3>
+                    <p class="desc-dia">
+                        Retratos, dioramas históricos y escenas a escala que ilustran expediciones y épocas pasadas.
+                    </p>
+                    <p class="desc-noche">
+                        Teddy Roosevelt aconseja a los visitantes mientras Jedediah y Octavius organizan sus propias batallas en las vitrinas.
+                    </p>
+                    <a href="#galeria-historia" class="btn-enlace">Ver en galería →</a>
+                </article>
+
+                <article class="tarjeta-expo">
+                    <span class="etiqueta-tema">Egipto Antiguo</span>
+                    <h3>Tesoros del Nilo</h3>
+                    <p class="desc-dia">
+                        Sarcófagos, jeroglíficos, estatuas ceremoniales y piezas funerarias del antiguo Egipto.
+                    </p>
+                    <p class="desc-noche">
+                        Los gobernantes y guardianes de piedra salen de sus vitrinas para reunirse cerca de la sala egipcia.
+                    </p>
+                    <a href="#galeria-egipto" class="btn-enlace">Ver en galería →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="seccion">
+            <h2 class="titulo-dia">Galería de Exhibiciones</h2>
+            <h2 class="titulo-noche">Registro Nocturno en las Salas</h2>
+
+            <p class="intro-seccion info-dia">
+                Durante el día las piezas permanecen estáticas en sus exhibiciones habituales.
+            </p>
+            <p class="intro-seccion info-noche">
+                Al caer la noche, las vitrinas quedan atrás y las salas muestran lo que ocurre cuando nadie vigila.
+            </p>
+
+            <div id="galeria-dinosaurios" class="bloque-galeria">
+                <h3>Dinosaurios</h3>
+                <div class="grid-fotos">
+                    <figure class="pieza">
+                        <div class="media-turno">
+                            <img src="Rexy.jpg" alt="Esqueleto de Tyrannosaurus Rex en exhibición diurna" class="img-dia">
+                            <iframe class="vid-noche" width="560" height="315" src="https://www.youtube.com/embed/TPACPYYriyI?mute=1&autoplay=1&si=AJy4h4FkwvWcgd2v&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <figcaption>
+                            <strong>Tyrannosaurus Rex (Rexy):</strong>
+                            <span class="desc-atracción-dia">Montaje esquelético principal en el salón central.</span>
+                            <span class="desc-atracción-noche">Camina por el gran vestíbulo moviendo la cola y buscando con qué jugar.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div id="galeria-fauna" class="bloque-galeria">
+                <h3>Fauna</h3>
+                <div class="grid-fotos">
+                    <figure class="pieza">
+                        <div class="media-turno">
+                            <img src="Dexter.jpg" alt="Mono capuchino en exhibición diurna" class="img-dia">
+                            <iframe class="vid-noche" width="560" height="315" src="https://www.youtube.com/embed/Mrd1V4xnCp0?mute=1&autoplay=1&si=k7mSRZV4KUMHGhTC&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <figcaption>
+                            <strong>Mono Capuchino (Dexter):</strong>
+                            <span class="desc-atracción-dia">Exhibición de fauna en calma durante el horario diurno.</span>
+                            <span class="desc-atracción-noche">Salta entre vitrinas haciendo travesuras y robando llaves o papeles de los guardias.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div id="galeria-historia" class="bloque-galeria">
+                <h3>Historia y Miniaturas</h3>
+                <div class="grid-fotos">
+                    <figure class="pieza">
+                        <div class="media-turno">
+                            <img src="Teddy.jpg" alt="Exhibición de Teddy Roosevelt durante el día" class="img-dia">
+                            <iframe class="vid-noche"
+                                src="https://www.youtube.com/embed/Jvlv-SvL2cU?mute=1&autoplay=1&si=smMCNHszoo6Lh10d"
+                                title="YouTube video player"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <figcaption>
+                            <strong>Teddy Roosevelt:</strong>
+                            <span class="desc-atracción-dia">Exhibición histórica con indumentaria de expedición y retrato conmemorativo.</span>
+                            <span class="desc-atracción-noche">Cobra vida con su carácter decidido para orientar y proteger el rumbo de la noche.</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="pieza">
+                        <div class="media-turno">
+                            <img src="SHip.jpg" alt="Miniaturas del vaquero y el romano en vitrina durante el día" class="img-dia">
+                            <iframe  class="vid-noche" width="560" height="315" src="https://www.youtube.com/embed/3dZOQ0o7GDo?mute=1&autoplay=1&si=bIC6CNUZjCclHlib;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <figcaption>
+                            <strong>Miniaturas (Jedediah y Octavius):</strong>
+                            <span class="desc-atracción-dia">Pequeñas figuras de diorama representando un vaquero del oeste y un centurión romano.</span>
+                            <span class="desc-atracción-noche">Cobran vida a escala diminuta alternando entre rivalidades cómicas y alianzas inesperadas.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div id="galeria-egipto" class="bloque-galeria">
+                <h3>Egipto</h3>
+                <div class="grid-fotos">
+                    <figure class="pieza">
+                        <div class="media-turno">
+                            <img src="Faraon.jpg" alt="Estatua y reliquias egipcias durante el día" class="img-dia">
+                            <iframe  class="vid-noche" width="560" height="315" src="https://www.youtube.com/embed/A_PI6ed8Dlo?mute=1&autoplay=1&si=6Z5aqg5_l2tKUGF1;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <figcaption>
+                            <strong>Faraón Ahkmenrah:</strong>
+                            <span class="desc-atracción-dia">Pieza central de la colección del antiguo Egipto.</span>
+                            <span class="desc-atracción-noche">Recorre las galerías observando el orden de las exhibiciones hasta el amanecer.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="horarios" class="seccion">
+            <h2>Horarios de Visita</h2>
+            <p class="intro-seccion">Consulta los días y horas de apertura del museo.</p>
+
+            <table class="tabla-datos">
+                <thead>
+                    <tr>
+                        <th>Días</th>
+                        <th>Horario</th>
+                        <th>Observaciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Martes a Viernes</td>
+                        <td>09:00 - 18:00 hrs</td>
+                        <td>Acceso general a salas permanentes</td>
+                    </tr>
+                    <tr>
+                        <td>Sábados y Domingos</td>
+                        <td>10:00 - 19:00 hrs</td>
+                        <td>Recorridos familiares y actividades guiadas</td>
+                    </tr>
+                    <tr>
+                        <td>Lunes</td>
+                        <td>Cerrado</td>
+                        <td>Mantenimiento y conservación de colecciones</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="entradas" class="seccion">
+            <h2>Entradas y Tarifas</h2>
+            <p class="intro-seccion">Elige el pase correspondiente a tu visita.</p>
+
+            <div class="grid-entradas">
+                <div class="tarjeta-boleto">
+                    <h3>Admisión General</h3>
+                    <p class="precio">$25 USD</p>
+                    <p>Acceso a todas las salas permanentes del museo.</p>
+                </div>
+
+                <div class="tarjeta-boleto">
+                    <h3>Estudiantes y Adultos Mayores</h3>
+                    <p class="precio">$18 USD</p>
+                    <p>Tarifa preferencial presentando credencial vigente.</p>
+                </div>
+
+                <div class="tarjeta-boleto">
+                    <h3>Pase Familiar</h3>
+                    <p class="precio">$65 USD</p>
+                    <p>Incluye acceso para 2 adultos y hasta 3 menores.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ubicacion" class="seccion">
+            <h2>Ubicación y Contacto</h2>
+            <div class="grid-contacto">
+                <div class="info-ubicacion">
+                    <p><strong>Dirección:</strong> 200 Central Park West, New York, NY 10024</p>
+                    <p><strong>Teléfono:</strong> +1 (212) 769-5100</p>
+                    <p><strong>Correo:</strong> contacto@museonatural.org</p>
+                    <a href="https://maps.google.com/?q=American+Museum+of+Natural+History" target="_blank" rel="noopener noreferrer" class="btn-mapa">Ver en Google Maps</a>
+                    <hr>
+                    <p>¿Tienes dudas sobre grupos escolares o visitas especiales? Escríbenos mediante el formulario.</p>
+                </div>
+
+                <form class="formulario-contacto" action="#" method="post">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+
+                    <label for="asunto">Asunto</label>
+                    <select id="asunto" name="asunto">
+                        <option value="visita">Información de visita</option>
+                        <option value="grupos">Grupos escolares</option>
+                        <option value="exposiciones">Exposiciones</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta..."></textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar consulta</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="pie-pagina">
+            <div class="zona-reliquia">
+                <p class="pista-reliquia-dia">
+                    <em>"Cuando el sol se oculte tras las murallas, aquel que toque el oro antiguo despertará a los durmientes..."</em>
+                </p>
+                <p class="pista-reliquia-noche">
+                    <em>"...y solo cuando el oro vuelva a sentir tu toque, los pasos se detendrán y el silencio regresará antes del amanecer."</em>
+                </p>
+
+                <label for="modo-noche" class="tablilla-ahkmenrah" title="Toca la Tabla de Ahkmenrah bajo tu propio riesgo" onclick="document.getElementById('inicio').scrollIntoView({ behavior: 'smooth' });">
+                    <img src="Tabla.png" alt="Tabla de Ahkmenrah" class="tablilla-img">
+                </label>
+            </div>
+
+            <p class="copyright">Museo Americano de Historia Natural.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
